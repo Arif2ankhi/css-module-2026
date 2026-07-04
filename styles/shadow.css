@@ -1,0 +1,19 @@
+.blog{
+    background-color: rgb(163, 82, 82);
+    width: 400px;
+    margin: 50px;
+    box-shadow: -10px -20px 50px black;
+
+}
+#header{
+    background-color: rgb(93, 129, 117);
+    background-image: url('/images/sea.JPEG');
+    background-repeat: no-repeat;
+    /* background-size: cover; */
+    background-position: center;
+    height: 1200px;
+}
+#header h1{
+    text-align: center;
+    padding-top: 50px;
+}
